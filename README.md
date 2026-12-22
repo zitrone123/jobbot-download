@@ -72,7 +72,7 @@ Getestet ist die App bisher nur in einem nachgestellten Handy mit Android 14. En
 
 ## Das brauchst du
 
-- für Mails und Entwürfe: ein Gmail-Konto. Am Computer ab 4.6.0 mit „Mit Google anmelden“ (noch in Erprobung), sonst mit Bestätigung in zwei Schritten und einem App-Passwort
+- für Mails und Entwürfe: ein Gmail-Konto. Am Computer ab 4.6.0 mit „Mit Google anmelden“, sonst mit Bestätigung in zwei Schritten und einem App-Passwort
 - für Bewerbungsschreiben: deinen Lebenslauf als PDF oder Word-Datei
 - nur für Bewerbungsschreiben: einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18) oder, nur am Computer, [Claude](https://platform.claude.com) (kostenpflichtig)
 
