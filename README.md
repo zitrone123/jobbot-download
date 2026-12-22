@@ -1,4 +1,4 @@
-> **Disclaimer:** This program was made with AI.
+**\* MADE WITH AI \***
 
 # JobBot
 
