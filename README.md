@@ -22,7 +22,7 @@ Die Links für Windows und Mac führen immer zur neuesten Version.
 2. Meldet Windows „Der Computer wurde durch Windows geschützt“: **Weitere Informationen** → **Trotzdem ausführen**. Die Meldung kommt, weil das Programm nicht signiert ist.
 3. JobBot über das Startmenü öffnen.
 
-**Update:** JobBot schließen und das neue Setup einfach drüberinstallieren. Deine Einstellungen bleiben erhalten.
+**Update:** Ab 4.2.0 zeigt JobBot neue Versionen oben an und installiert sie mit „Jetzt aktualisieren“. **Hast du noch 3.7.0 oder älter?** Dann JobBot schließen und das neue Setup einmal drüberinstallieren. Deine Einstellungen bleiben erhalten.
 
 ## Installieren am Mac
 
@@ -31,6 +31,8 @@ Die Links für Windows und Mac führen immer zur neuesten Version.
 3. Blockiert macOS den Start: Systemeinstellungen → Datenschutz & Sicherheit → ganz unten **Dennoch öffnen**.
 
 Der erste Start dauert 1 bis 2 Minuten. Die Mac-Version ist noch wenig getestet.
+
+**Update:** Ab 4.2.0 mit „Jetzt aktualisieren“ in JobBot. **Hast du noch 3.7.0 oder älter?** Dann JobBot schließen, die neue ZIP laden und den alten JobBot-Ordner an derselben Stelle durch den neuen ersetzen. Deine Einstellungen liegen woanders und bleiben erhalten.
 
 ## Installieren auf Android: Testversion (Beta)
 
@@ -63,9 +65,10 @@ JobBot ist kein Angebot von EURES, AMS oder Adzuna. Postleitzahlen: [geonames.or
 
 - Einstellungen und Briefe bleiben auf deinem Gerät. Passwörter und Schlüssel liegen in der Windows-Anmeldeinformationsverwaltung, im Schlüsselbund des Mac oder im sicheren Speicher deines Handys.
 - Um Anschrift und E-Mail-Adresse einer Firma zu finden, öffnet JobBot die Webseite der Firma. Angaben zu dir gehen dabei nicht mit.
-- Für Bewerbungsschreiben geht dein Lebenslauf an die gewählte KI. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
+- Für Bewerbungsschreiben und die anderen KI-Hilfen geht dein Lebenslauf an die gewählte KI. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
 - Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
 - Beim Öffnen sieht JobBot auf dieser Seite nach, ob es eine neuere Version gibt. Persönliche Daten werden dabei nicht mitgeschickt.
+- Am Computer kann JobBot auf Wunsch dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet. JobBot liest dabei nur und gibt keine Mailtexte an eine KI weiter.
 - „Feedback geben“ schickt deinen Text von deinem Gmail-Konto an den Entwickler, zusammen mit JobBot-Version und System. Er sieht dabei deine E-Mail-Adresse.
 - An EURES gehen nur Suchbegriff, Bundesland und Vollzeit/Teilzeit, keine Angaben zu deiner Person.
 - Kennt JobBot deinen Wohnort nicht oder nutzt du Adzuna, schlägt es ihn einmal bei OpenStreetMap nach, um den Umkreis zu messen.
