@@ -8,13 +8,34 @@ JobBot sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und sc
 
 ## Herunterladen
 
-| System | Datei |
-|---|---|
-| Windows 10/11 (64 Bit) | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
-| Mac (Testversion) | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
-| Android 7 oder neuer, Testversion (Beta) | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
+| System | Version | Datei |
+|---|---|---|
+| Windows 10/11 (64 Bit) | **4.3.0** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
+| Mac (Testversion) | **4.3.0** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
+| Android 7 oder neuer | **0.2.0 Testversion (Beta)** | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
 
 Die Links für Windows und Mac führen immer zur neuesten Version.
+
+### Alle Versionen
+
+Nimm am besten die neueste. Die älteren sind nur für den Notfall da.
+
+**Windows und Mac**
+
+| Version | Stand | Veröffentlicht | Download |
+|---|---|---|---|
+| [4.3.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.3.0) | **neueste** | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Mac.zip) |
+| [4.2.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.2.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Mac.zip) |
+| [3.7.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.7.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Mac.zip) |
+| [3.6.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.6.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Mac.zip) |
+| [3.5.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Mac.zip) |
+
+**Android**
+
+| Version | Stand | Veröffentlicht | Download |
+|---|---|---|---|
+| [0.2.0 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.2.0) | **neueste** Testversion | 22.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
+| [0.1.2 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.1.2) | ältere Testversion | 22.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.1.2/JobBot_Android_Beta.apk) |
 
 ## Installieren unter Windows
 
