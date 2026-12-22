@@ -41,6 +41,12 @@ Alles trägst du im Programm unter „Einstellungen“ ein.
 - Einstellungen und Briefe bleiben auf deinem Computer. Passwörter und Schlüssel liegen in der Windows-Anmeldeinformationsverwaltung oder im Schlüsselbund des Mac.
 - Für Bewerbungsschreiben geht dein Lebenslauf an die gewählte KI. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
 - Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
+- Beim Öffnen sieht JobBot auf dieser Seite nach, ob es eine neuere Version gibt. Persönliche Daten werden dabei nicht mitgeschickt.
+- „Feedback geben“ schickt deinen Text von deinem Gmail-Konto an den Entwickler, zusammen mit JobBot-Version und System. Er sieht dabei deine E-Mail-Adresse.
 - Deinen Wohnort schlägt JobBot einmal bei OpenStreetMap nach, um den Umkreis zu messen.
+
+## Feedback
+
+Am einfachsten über den blauen Knopf „Feedback geben“ oben in JobBot (ab Version 3.6.0).
 
 JobBot ist ein privates Projekt und wird ohne Garantie angeboten.
