@@ -2,16 +2,16 @@
 
 <br>
 
-# JobBot
+# JobBot Österreich
 
-JobBot sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und schreibt auf Wunsch Entwürfe für deine Bewerbungen. **JobBot bewirbt sich nie selbst:** Die Bewerbungen liegen als Entwurf in deinem eigenen Postfach. Du liest sie, passt sie an und schickst sie selbst ab.
+JobBot Österreich (kurz: JobBot) sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und schreibt auf Wunsch Entwürfe für deine Bewerbungen. **JobBot bewirbt sich nie selbst:** Die Bewerbungen liegen als Entwurf in deinem eigenen Postfach. Du liest sie, passt sie an und schickst sie selbst ab.
 
 ## Herunterladen
 
 | System | Version | Datei |
 |---|---|---|
-| Windows 10/11 (64 Bit) | **4.5.0** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
-| Mac (Testversion) | **4.5.0** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
+| Windows 10/11 (64 Bit) | **4.6.0** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
+| Mac (Testversion) | **4.6.0** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
 | Android 7 oder neuer | **0.2.0 Testversion (Beta)** | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
 
 Die Links für Windows und Mac führen immer zur neuesten Version.
@@ -24,7 +24,8 @@ Nimm am besten die neueste. Die älteren sind nur für den Notfall da.
 
 | Version | Stand | Veröffentlicht | Download |
 |---|---|---|---|
-| [4.5.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.5.0) | **neueste** | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Mac.zip) |
+| [4.6.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.6.0) | **neueste** | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Mac.zip) |
+| [4.5.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Mac.zip) |
 | [4.3.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.3.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Mac.zip) |
 | [4.2.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.2.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Mac.zip) |
 | [3.7.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.7.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Mac.zip) |
@@ -70,7 +71,7 @@ Getestet ist die App bisher nur in einem nachgestellten Handy mit Android 14. En
 
 ## Das brauchst du
 
-- für Mails und Entwürfe: ein Gmail-Konto mit Bestätigung in zwei Schritten und einem App-Passwort
+- für Mails und Entwürfe: ein Gmail-Konto. Am Computer ab 4.6.0 mit „Mit Google anmelden“ (noch in Erprobung), sonst mit Bestätigung in zwei Schritten und einem App-Passwort
 - für Bewerbungsschreiben: deinen Lebenslauf als PDF oder Word-Datei
 - nur für Bewerbungsschreiben: einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18) oder, nur am Computer, [Claude](https://platform.claude.com) (kostenpflichtig)
 

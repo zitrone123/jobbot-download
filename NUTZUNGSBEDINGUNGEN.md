@@ -1,4 +1,4 @@
-# Nutzungsbedingungen von JobBot
+# Nutzungsbedingungen von JobBot Österreich
 
 Stand: 22. Dezember 2026
 

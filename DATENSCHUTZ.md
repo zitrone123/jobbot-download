@@ -1,8 +1,8 @@
-# Datenschutzerklärung von JobBot
+# Datenschutzerklärung von JobBot Österreich
 
 Stand: 22. Dezember 2026
 
-JobBot ist ein privates, kostenloses Projekt. Fragen zum Datenschutz: jobbot.feedback@gmail.com
+JobBot Österreich (kurz: JobBot) ist ein privates, kostenloses Projekt. Fragen zum Datenschutz: jobbot.feedback@gmail.com
 
 ## Kurz gesagt
 
