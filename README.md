@@ -65,7 +65,7 @@ JobBot ist kein Angebot von EURES, AMS oder Adzuna. Postleitzahlen: [geonames.or
 
 - Einstellungen und Briefe bleiben auf deinem Gerät. Passwörter und Schlüssel liegen in der Windows-Anmeldeinformationsverwaltung, im Schlüsselbund des Mac oder im sicheren Speicher deines Handys.
 - Um Anschrift und E-Mail-Adresse einer Firma zu finden, öffnet JobBot die Webseite der Firma. Angaben zu dir gehen dabei nicht mit.
-- Für Bewerbungsschreiben und die anderen KI-Hilfen geht dein Lebenslauf an die gewählte KI. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
+- Für Bewerbungsschreiben und die anderen KI-Hilfen geht dein Lebenslauf an die gewählte KI, für Bewerbungsschreiben auch, was du bei „Etwas Persönliches“, „Meine Stärken“ und „Mein Schreibstil“ einträgst. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
 - Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
 - Beim Öffnen sieht JobBot auf dieser Seite nach, ob es eine neuere Version gibt. Persönliche Daten werden dabei nicht mitgeschickt.
 - Am Computer kann JobBot auf Wunsch dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet. JobBot liest dabei nur und gibt keine Mailtexte an eine KI weiter.
