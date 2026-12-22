@@ -1,6 +1,6 @@
 # Datenschutzerklärung von JobBot Österreich
 
-Stand: 22. Dezember 2026
+Stand: 23. Dezember 2026
 
 JobBot Österreich (kurz: JobBot) ist ein privates, kostenloses Projekt. Fragen zum Datenschutz: jobbot.feedback@gmail.com
 
@@ -16,9 +16,10 @@ Meldest du dich mit Google an, fragt JobBot nach diesen Rechten:
 |---|---|
 | deine E-Mail-Adresse (`openid`, `email`) | damit JobBot weiß, an wen es deine Übersicht schickt |
 | Entwürfe verwalten und E-Mails senden (`gmail.compose`) | um Bewerbungen als Entwurf in dein Postfach zu legen, dir die Übersicht zu schicken und dein Feedback zu senden, wenn du auf den Knopf klickst |
+| E-Mails ansehen (`gmail.readonly`), ab Version 0.4.8 und nur auf Wunsch | um abgeschickte Bewerbungen und Antworten zu erkennen. JobBot fragt erst danach, wenn du diese Funktion einschaltest |
 
 - JobBot schickt **nie selbst eine Bewerbung** an eine Firma.
-- JobBot liest über diese Anmeldung keine Mails.
+- Ohne die Postfach-Prüfung (siehe unten) liest JobBot über diese Anmeldung keine Mails.
 - Dein Google-Passwort sieht JobBot nicht. Du gibst es nur bei Google ein.
 - Gespeichert werden nur deine E-Mail-Adresse und der Zugang, den Google ausstellt. Der Zugang liegt im geschützten Speicher deines Geräts (Windows-Anmeldeinformationsverwaltung oder Schlüsselbund des Mac).
 - Daten aus deinem Google-Konto werden nicht verkauft, nicht für Werbung verwendet, nicht an eine KI geschickt und nicht an andere weitergegeben.
@@ -39,7 +40,8 @@ Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersich
 | Adzuna | Suchbegriff, Ort und Umkreis, dein Adzuna-Zugang | nur, wenn du ein Adzuna-Konto einträgst |
 | OpenStreetMap | dein Wohnort (nur der Ort) | einmal, falls JobBot ihn nicht kennt oder du Adzuna nutzt |
 | Webseiten von Firmen | nichts über dich, die Seite wird nur geöffnet | um Anschrift und E-Mail-Adresse der Firma zu finden |
-| Google Gemini oder Anthropic Claude | Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief | nur, wenn du die KI-Hilfen einschaltest |
+| Google Gemini oder Anthropic Claude | Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief | nur, wenn du die KI-Hilfen einschaltest. Mit „Auf diesem Computer“ bleiben die Bewerbungsschreiben samt Lebenslauf bei dir |
+| Ollama (Modell-Download) | nichts über dich, das Sprachmodell wird nur geladen | nur, wenn du auf „Modell laden“ klickst |
 | Gmail oder dein Mail-Anbieter | deine Entwürfe und Mails | beim Senden |
 | GitHub | nichts über dich, nur die Frage nach einer neuen Version | beim Öffnen und bei Updates |
 
@@ -49,7 +51,14 @@ Wie bei jeder Verbindung im Internet sehen diese Dienste deine IP-Adresse.
 
 ## Postfach-Prüfung (freiwillig)
 
-Am Computer kann JobBot dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet und geht nur mit einem App-Passwort, nicht mit der Google-Anmeldung. JobBot liest dabei nur, und alles bleibt auf deinem Gerät.
+Am Computer kann JobBot dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet. Es geht mit einem App-Passwort oder, ab Version 0.4.8, mit der Google-Anmeldung und dem zusätzlichen Leserecht.
+
+- Bei gesendeten Mails liest JobBot nur Datum, Betreff, Empfänger und technische Kennungen der Mail.
+- Ganze Mails liest JobBot nur, wenn sie zu einer deiner Bewerbungen gehören oder von der Firma kommen. Anhänge werden nicht ausgewertet.
+- Gespeichert werden nur Absender, Betreff, Tag und technische Kennungen, und zwar nur auf deinem Gerät.
+- JobBot ändert und löscht dabei nichts, und kein Text aus deinen Mails geht an eine KI.
+
+**Leserecht zurücknehmen:** die Funktion ausschalten und in den Einstellungen auf „Neu anmelden“ und „Speichern“ klicken. Ganz löschen kannst du den Zugang wie oben beschrieben.
 
 ## Feedback
 

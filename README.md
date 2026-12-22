@@ -10,28 +10,29 @@ JobBot Österreich (kurz: JobBot) sucht jeden Tag neue Jobs in Österreich, schi
 
 | System | Version | Datei |
 |---|---|---|
-| Windows 10/11 (64 Bit) | **4.7.0** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
-| Mac (Testversion) | **4.7.0** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
+| Windows 10/11 (64 Bit) | **0.4.8 (Beta)** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
+| Mac (Testversion) | **0.4.8 (Beta)** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
 | Android 7 oder neuer | **0.2.0 Testversion (Beta)** | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
 
 Die Links für Windows und Mac führen immer zur neuesten Version.
 
 ### Alle Versionen
 
-Nimm am besten die neueste. Die älteren sind nur für den Notfall da.
+Nimm am besten die neueste. Die älteren sind nur für den Notfall da. JobBot ist noch in der Beta, daher heißen die Versionen jetzt 0.x: Aus 4.7.0 wurde 0.4.7. In den Links steht weiter die alte Nummer.
 
 **Windows und Mac**
 
 | Version | Stand | Veröffentlicht | Download |
 |---|---|---|---|
-| [4.7.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.7.0) | **neueste** | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.7.0/JobBot_Mac.zip) |
-| [4.6.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.6.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Mac.zip) |
-| [4.5.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Mac.zip) |
-| [4.3.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.3.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Mac.zip) |
-| [4.2.0](https://github.com/zitrone123/jobbot-download/releases/tag/v4.2.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Mac.zip) |
-| [3.7.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.7.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Mac.zip) |
-| [3.6.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.6.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Mac.zip) |
-| [3.5.0](https://github.com/zitrone123/jobbot-download/releases/tag/v3.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Mac.zip) |
+| [0.4.8 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.8.0) | **neueste** | 23.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.8.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.8.0/JobBot_Mac.zip) |
+| [0.4.7 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.7.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.7.0/JobBot_Mac.zip) |
+| [0.4.6 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.6.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.6.0/JobBot_Mac.zip) |
+| [0.4.5 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.5.0/JobBot_Mac.zip) |
+| [0.4.3 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.3.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.3.0/JobBot_Mac.zip) |
+| [0.4.2 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v4.2.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v4.2.0/JobBot_Mac.zip) |
+| [0.3.7 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v3.7.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.7.0/JobBot_Mac.zip) |
+| [0.3.6 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v3.6.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.6.0/JobBot_Mac.zip) |
+| [0.3.5 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/v3.5.0) | älter | 22.12.2026 | [Windows](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Setup.exe) · [Mac](https://github.com/zitrone123/jobbot-download/releases/download/v3.5.0/JobBot_Mac.zip) |
 
 **Android**
 
@@ -46,7 +47,7 @@ Nimm am besten die neueste. Die älteren sind nur für den Notfall da.
 2. Meldet Windows „Der Computer wurde durch Windows geschützt“: **Weitere Informationen** → **Trotzdem ausführen**. Die Meldung kommt, weil das Programm nicht signiert ist.
 3. JobBot über das Startmenü öffnen.
 
-**Update:** Ab 4.2.0 zeigt JobBot neue Versionen oben an und installiert sie mit „Jetzt aktualisieren“. **Hast du noch 3.7.0 oder älter?** Dann JobBot schließen und das neue Setup einmal drüberinstallieren. Deine Einstellungen bleiben erhalten.
+**Update:** Ab 0.4.2 (früher 4.2.0) zeigt JobBot neue Versionen oben an und installiert sie mit „Jetzt aktualisieren“. **Hast du noch 0.3.7 (3.7.0) oder älter?** Dann JobBot schließen und das neue Setup einmal drüberinstallieren. Deine Einstellungen bleiben erhalten.
 
 ## Installieren am Mac
 
@@ -56,7 +57,7 @@ Nimm am besten die neueste. Die älteren sind nur für den Notfall da.
 
 Der erste Start dauert 1 bis 2 Minuten. Die Mac-Version ist noch wenig getestet.
 
-**Update:** Ab 4.2.0 mit „Jetzt aktualisieren“ in JobBot. **Hast du noch 3.7.0 oder älter?** Dann JobBot schließen, die neue ZIP laden und den alten JobBot-Ordner an derselben Stelle durch den neuen ersetzen. Deine Einstellungen liegen woanders und bleiben erhalten.
+**Update:** Ab 0.4.2 (früher 4.2.0) mit „Jetzt aktualisieren“ in JobBot. **Hast du noch 0.3.7 (3.7.0) oder älter?** Dann JobBot schließen, die neue ZIP laden und den alten JobBot-Ordner an derselben Stelle durch den neuen ersetzen. Deine Einstellungen liegen woanders und bleiben erhalten.
 
 ## Installieren auf Android: Testversion (Beta)
 
@@ -72,9 +73,12 @@ Getestet ist die App bisher nur in einem nachgestellten Handy mit Android 14. En
 
 ## Das brauchst du
 
-- für Mails und Entwürfe: ein Gmail-Konto. Am Computer ab 4.6.0 mit „Mit Google anmelden“, sonst mit Bestätigung in zwei Schritten und einem App-Passwort
+- für Mails und Entwürfe: ein Gmail-Konto. Am Computer ab 0.4.6 mit „Mit Google anmelden“, sonst mit Bestätigung in zwei Schritten und einem App-Passwort
 - für Bewerbungsschreiben: deinen Lebenslauf als PDF oder Word-Datei
-- nur für Bewerbungsschreiben: einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18) oder, nur am Computer, [Claude](https://platform.claude.com) (kostenpflichtig)
+- nur für Bewerbungsschreiben, eines davon:
+  - einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18)
+  - nur am Computer: einen Schlüssel für [Claude](https://platform.claude.com) (kostenpflichtig)
+  - nur am Computer, ab 0.4.8: das kostenlose Programm [Ollama](https://ollama.com/download) und 8 GB freien Speicherplatz, ganz ohne Schlüssel
 
 Für die Jobsuche selbst brauchst du kein Konto. Alles andere trägst du im Programm unter „Einstellungen“ ein, am Handy unter „Einrichtung“.
 
@@ -91,7 +95,7 @@ Kurz zusammengefasst. Alles im Detail: [Datenschutzerklärung](DATENSCHUTZ.md) �
 
 - Einstellungen und Briefe bleiben auf deinem Gerät. Passwörter und Schlüssel liegen in der Windows-Anmeldeinformationsverwaltung, im Schlüsselbund des Mac oder im sicheren Speicher deines Handys.
 - Um Anschrift und E-Mail-Adresse einer Firma zu finden, öffnet JobBot die Webseite der Firma. Angaben zu dir gehen dabei nicht mit.
-- Für Bewerbungsschreiben und die anderen KI-Hilfen geht dein Lebenslauf an die gewählte KI, für Bewerbungsschreiben auch, was du bei „Etwas Persönliches“, „Meine Stärken“ und „Mein Schreibstil“ einträgst. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
+- Für Bewerbungsschreiben und die anderen KI-Hilfen geht dein Lebenslauf an die gewählte KI, für Bewerbungsschreiben auch, was du bei „Etwas Persönliches“, „Meine Stärken“ und „Mein Schreibstil“ einträgst. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen. Schreibt die KI auf deinem eigenen Computer, bleiben Brief und Lebenslauf bei dir.
 - Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
 - Beim Öffnen sieht JobBot auf dieser Seite nach, ob es eine neuere Version gibt. Persönliche Daten werden dabei nicht mitgeschickt.
 - Am Computer kann JobBot auf Wunsch dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet. JobBot liest dabei nur und gibt keine Mailtexte an eine KI weiter.
@@ -101,6 +105,6 @@ Kurz zusammengefasst. Alles im Detail: [Datenschutzerklärung](DATENSCHUTZ.md) �
 
 ## Feedback
 
-Am einfachsten über den blauen Knopf „Feedback geben“ oben in JobBot (ab Version 3.6.0).
+Am einfachsten über den blauen Knopf „Feedback geben“ oben in JobBot (ab Version 0.3.6).
 
 JobBot ist ein privates Projekt und wird ohne Garantie angeboten.
