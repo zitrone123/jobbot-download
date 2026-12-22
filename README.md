@@ -1,0 +1,46 @@
+# JobBot
+
+JobBot sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und schreibt auf Wunsch Entwürfe für deine Bewerbungen. **JobBot bewirbt sich nie selbst:** Die Bewerbungen liegen als Entwurf in deinem eigenen Postfach. Du liest sie, passt sie an und schickst sie selbst ab.
+
+## Herunterladen
+
+| System | Datei |
+|---|---|
+| Windows 10/11 (64 Bit) | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
+| Mac (Testversion) | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
+
+Die Links führen immer zur neuesten Version.
+
+## Installieren unter Windows
+
+1. `JobBot_Setup.exe` öffnen und durchklicken. Admin-Rechte sind nicht nötig.
+2. Meldet Windows „Der Computer wurde durch Windows geschützt“: **Weitere Informationen** → **Trotzdem ausführen**. Die Meldung kommt, weil das Programm nicht signiert ist.
+3. JobBot über das Startmenü öffnen.
+
+**Update:** JobBot schließen und das neue Setup einfach drüberinstallieren. Deine Einstellungen bleiben erhalten.
+
+## Installieren am Mac
+
+1. [Python 3.12](https://www.python.org/downloads/macos/) installieren (macOS 64-bit universal2 installer).
+2. `JobBot_Mac.zip` entpacken, zum Beispiel in „Dokumente“, und `JobBot.command` doppelklicken.
+3. Blockiert macOS den Start: Systemeinstellungen → Datenschutz & Sicherheit → ganz unten **Dennoch öffnen**.
+
+Der erste Start dauert 1 bis 2 Minuten. Die Mac-Version ist noch wenig getestet.
+
+## Das brauchst du
+
+- ein kostenloses Konto bei [Adzuna](https://developer.adzuna.com) (jede Person ihr eigenes)
+- ein Gmail-Konto mit Bestätigung in zwei Schritten und einem App-Passwort
+- deinen Lebenslauf als PDF oder Word-Datei
+- nur für Bewerbungsschreiben: einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18) oder [Claude](https://platform.claude.com) (kostenpflichtig)
+
+Alles trägst du im Programm unter „Einstellungen“ ein.
+
+## Datenschutz
+
+- Einstellungen und Briefe bleiben auf deinem Computer. Passwörter und Schlüssel liegen in der Windows-Anmeldeinformationsverwaltung oder im Schlüsselbund des Mac.
+- Für Bewerbungsschreiben geht dein Lebenslauf an die gewählte KI. Vorher entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen.
+- Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
+- Deinen Wohnort schlägt JobBot einmal bei OpenStreetMap nach, um den Umkreis zu messen.
+
+JobBot ist ein privates Projekt und wird ohne Garantie angeboten.
