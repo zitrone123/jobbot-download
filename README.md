@@ -12,8 +12,9 @@ JobBot sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und sc
 |---|---|
 | Windows 10/11 (64 Bit) | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
 | Mac (Testversion) | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
+| Android 7 oder neuer, Testversion (Beta) | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.1.2/JobBot_Android_Beta.apk) |
 
-Die Links führen immer zur neuesten Version.
+Die Links für Windows und Mac führen immer zur neuesten Version.
 
 ## Installieren unter Windows
 
@@ -31,7 +32,17 @@ Die Links führen immer zur neuesten Version.
 
 Der erste Start dauert 1 bis 2 Minuten. Die Mac-Version ist noch wenig getestet.
 
-## Das brauchst du
+## Installieren auf Android: Testversion (Beta)
+
+1. `JobBot_Android_Beta.apk` am Handy herunterladen und öffnen.
+2. Android fragt, ob der Browser Apps installieren darf, weil JobBot nicht aus dem Play Store kommt. Einmal erlauben, danach kannst du es wieder ausschalten.
+3. **Installieren** antippen.
+
+Die App kann bisher Jobs suchen, merken, ausblenden und die Anzeige öffnen. Bewerbungsschreiben und Entwürfe gibt es nur am Computer. Getestet ist sie bisher nur in einem nachgestellten Handy mit Android 14. Sie braucht kein Konto. Gemerkte Jobs bleiben am Handy, an EURES gehen nur die Suchangaben (siehe Datenschutz).
+
+**Update:** Die App meldet neue Versionen noch nicht selbst. Neue APK von hier laden und drüberinstallieren, gemerkte Jobs bleiben erhalten.
+
+## Das brauchst du (Windows und Mac)
 
 - ein Gmail-Konto mit Bestätigung in zwei Schritten und einem App-Passwort
 - deinen Lebenslauf als PDF oder Word-Datei
