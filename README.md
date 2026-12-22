@@ -29,12 +29,18 @@ Der erste Start dauert 1 bis 2 Minuten. Die Mac-Version ist noch wenig getestet.
 
 ## Das brauchst du
 
-- ein kostenloses Konto bei [Adzuna](https://developer.adzuna.com) (jede Person ihr eigenes)
 - ein Gmail-Konto mit Bestätigung in zwei Schritten und einem App-Passwort
 - deinen Lebenslauf als PDF oder Word-Datei
 - nur für Bewerbungsschreiben: einen Schlüssel für [Gemini](https://aistudio.google.com) (kostenlos, ab 18) oder [Claude](https://platform.claude.com) (kostenpflichtig)
 
-Alles trägst du im Programm unter „Einstellungen“ ein.
+Für die Jobsuche selbst brauchst du kein Konto. Alles andere trägst du im Programm unter „Einstellungen“ ein.
+
+## Woher die Jobs kommen
+
+- **EURES**, das Jobportal der EU: kostenlos und ohne Anmeldung. Dort stehen auch die Stellen vom AMS, neue oft erst nach einigen Tagen.
+- **Adzuna** (freiwillig): zusätzliche Anzeigen von Firmen und Jobseiten, mit einem eigenen kostenlosen Konto bei [Adzuna](https://developer.adzuna.com).
+
+JobBot ist kein Angebot von EURES, AMS oder Adzuna. Postleitzahlen: [geonames.org](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
 ## Datenschutz
 
@@ -43,7 +49,8 @@ Alles trägst du im Programm unter „Einstellungen“ ein.
 - Beim kostenlosen Gemini darf Google die gesendeten Texte für seine KI nutzen, und Mitarbeiter können sie lesen.
 - Beim Öffnen sieht JobBot auf dieser Seite nach, ob es eine neuere Version gibt. Persönliche Daten werden dabei nicht mitgeschickt.
 - „Feedback geben“ schickt deinen Text von deinem Gmail-Konto an den Entwickler, zusammen mit JobBot-Version und System. Er sieht dabei deine E-Mail-Adresse.
-- Deinen Wohnort schlägt JobBot einmal bei OpenStreetMap nach, um den Umkreis zu messen.
+- An EURES gehen nur Suchbegriff, Bundesland und Vollzeit/Teilzeit, keine Angaben zu deiner Person.
+- Kennt JobBot deinen Wohnort nicht oder nutzt du Adzuna, schlägt es ihn einmal bei OpenStreetMap nach, um den Umkreis zu messen.
 
 ## Feedback
 
