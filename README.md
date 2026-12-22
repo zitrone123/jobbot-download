@@ -1,3 +1,5 @@
+> **Disclaimer:** This program was made with AI.
+
 # JobBot
 
 JobBot sucht jeden Tag neue Jobs in Österreich, schickt sie dir per Mail und schreibt auf Wunsch Entwürfe für deine Bewerbungen. **JobBot bewirbt sich nie selbst:** Die Bewerbungen liegen als Entwurf in deinem eigenen Postfach. Du liest sie, passt sie an und schickst sie selbst ab.
