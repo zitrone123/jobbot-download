@@ -39,7 +39,7 @@ Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersich
 | EURES (EU-Jobportal) | Suchbegriff, Bundesland, Vollzeit/Teilzeit | bei jeder Suche |
 | Adzuna | Suchbegriff, Ort und Umkreis, dein Adzuna-Zugang | nur, wenn du ein Adzuna-Konto einträgst |
 | OpenStreetMap | dein Wohnort (nur der Ort) | einmal, falls JobBot ihn nicht kennt oder du Adzuna nutzt |
-| Webseiten von Firmen | nichts über dich, die Seite wird nur geöffnet | um Anschrift und E-Mail-Adresse der Firma zu finden |
+| Webseiten von Firmen und der Bewerbungslink aus der Anzeige | nichts über dich, die Seite wird nur geöffnet | um Anschrift und E-Mail-Adresse der Firma zu finden |
 | Google Gemini oder Anthropic Claude | Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief | nur, wenn du die KI-Hilfen einschaltest. Mit „Auf diesem Computer“ bleiben die Bewerbungsschreiben samt Lebenslauf bei dir |
 | Ollama (Modell-Download) | nichts über dich, das Sprachmodell wird nur geladen | nur, wenn du auf „Modell laden“ klickst |
 | Gmail oder dein Mail-Anbieter | deine Entwürfe und Mails | beim Senden |
