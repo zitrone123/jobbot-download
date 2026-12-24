@@ -12,7 +12,7 @@ JobBot Österreich (kurz: JobBot) sucht jeden Tag neue Jobs in Österreich, schi
 |---|---|---|
 | Windows 10/11 (64 Bit) | **0.4.9.2 (Beta)** | [JobBot_Setup.exe](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Setup.exe) |
 | Mac (Testversion) | **0.4.9.2 (Beta)** | [JobBot_Mac.zip](https://github.com/zitrone123/jobbot-download/releases/latest/download/JobBot_Mac.zip) |
-| Android 7 oder neuer | **0.2.0 Testversion (Beta)** | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
+| Android 7 oder neuer | **0.2.1 Testversion (Beta)** | [JobBot_Android_Beta.apk](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.1/JobBot_Android_Beta.apk) |
 
 Die Links für Windows und Mac führen immer zur neuesten Version.
 
@@ -41,7 +41,8 @@ Nimm am besten die neueste. Die älteren sind nur für den Notfall da. JobBot is
 
 | Version | Stand | Veröffentlicht | Download |
 |---|---|---|---|
-| [0.2.0 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.2.0) | **neueste** Testversion | 22.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
+| [0.2.1 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.2.1) | **neueste** Testversion | 24.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.1/JobBot_Android_Beta.apk) |
+| [0.2.0 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.2.0) | ältere Testversion | 22.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.2.0/JobBot_Android_Beta.apk) |
 | [0.1.2 (Beta)](https://github.com/zitrone123/jobbot-download/releases/tag/android-v0.1.2) | ältere Testversion | 22.12.2026 | [Android](https://github.com/zitrone123/jobbot-download/releases/download/android-v0.1.2/JobBot_Android_Beta.apk) |
 
 ## Installieren unter Windows
