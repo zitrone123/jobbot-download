@@ -1,6 +1,6 @@
 # Datenschutzerklärung von JobBot Österreich
 
-Stand: 23. Dezember 2026
+Stand: 25. Dezember 2026
 
 JobBot Österreich (kurz: JobBot) ist ein privates, kostenloses Projekt. Fragen zum Datenschutz: jobbot.feedback@gmail.com
 
@@ -30,7 +30,7 @@ Die Nutzung von Daten aus Google-Diensten hält sich an die [Google API Services
 
 ## Was auf deinem Gerät liegt
 
-Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersicht deiner Bewerbungen. Passwörter und Schlüssel liegen im geschützten Speicher des Geräts. Das alles bleibt dort, bis du es löschst.
+Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersicht deiner Bewerbungen. Passwörter und Schlüssel liegen im geschützten Speicher des Geräts. Das alles bleibt dort, bis du es löschst. Ab Version 0.5.0 geht das auf einmal: „Einstellungen“ → „Mehr“ → „Alle Daten löschen“.
 
 ## Wohin JobBot Daten schickt
 
@@ -40,7 +40,7 @@ Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersich
 | Adzuna | Suchbegriff, Ort und Umkreis, dein Adzuna-Zugang | nur, wenn du ein Adzuna-Konto einträgst |
 | OpenStreetMap | dein Wohnort (nur der Ort) | einmal, falls JobBot ihn nicht kennt oder du Adzuna nutzt |
 | Webseiten von Firmen und der Bewerbungslink aus der Anzeige | nichts über dich, die Seite wird nur geöffnet | um Anschrift und E-Mail-Adresse der Firma zu finden |
-| Google Gemini oder Anthropic Claude | Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief | nur, wenn du die KI-Hilfen einschaltest. Mit „Auf diesem Computer“ bleiben die Bewerbungsschreiben samt Lebenslauf bei dir |
+| Google Gemini oder Anthropic Claude | Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief, ab Version 0.5.0 auch dein Text bei „In einem Satz“ (dein eigener Wohnort wird vorher ersetzt) | nur, wenn du die KI-Hilfen einschaltest. Mit „Auf diesem Computer“ bleiben die Bewerbungsschreiben samt Lebenslauf bei dir. |
 | Ollama (Modell-Download) | nichts über dich, das Sprachmodell wird nur geladen | nur, wenn du auf „Modell laden“ klickst |
 | Gmail oder dein Mail-Anbieter | deine Entwürfe und Mails | beim Senden |
 | GitHub | nichts über dich, nur die Frage nach einer neuen Version | beim Öffnen und bei Updates |
