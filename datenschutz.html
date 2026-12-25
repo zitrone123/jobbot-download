@@ -1,45 +1,4 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung – JobBot Österreich</title>
-<link rel="icon" href="symbol.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stil.css">
-</head>
-<body>
-<nav><div class="in"><a class="name" href="index.html">JobBot Österreich</a><a class="btn" href="index.html#laden">Herunterladen</a></div></nav>
-<main class="band text">
-<h1>Datenschutzerklärung von JobBot Österreich</h1>
-<p>Stand: 23. Dezember 2026</p>
-<p>JobBot Österreich (kurz: JobBot) ist ein privates, kostenloses Projekt. Fragen zum Datenschutz: <a href="mailto:jobbot.feedback@gmail.com">jobbot.feedback@gmail.com</a></p>
-<h2>Kurz gesagt</h2>
-<p>JobBot läuft auf deinem Gerät. Es gibt keinen JobBot-Server, keine Werbung und keine Auswertung deines Verhaltens. Der Entwickler bekommt deine Daten nicht. Einzige Ausnahme: Du schickst ihm selbst ein Feedback.</p>
-<h2>Anmeldung mit Google</h2>
-<p>Meldest du dich mit Google an, fragt JobBot nach diesen Rechten:</p>
-<table><thead><tr><th>Recht</th><th>Wofür</th></tr></thead><tbody><tr><td data-t="Recht">deine E-Mail-Adresse (<code>openid</code>, <code>email</code>)</td><td data-t="Wofür">damit JobBot weiß, an wen es deine Übersicht schickt</td></tr><tr><td data-t="Recht">Entwürfe verwalten und E-Mails senden (<code>gmail.compose</code>)</td><td data-t="Wofür">um Bewerbungen als Entwurf in dein Postfach zu legen, dir die Übersicht zu schicken und dein Feedback zu senden, wenn du auf den Knopf klickst</td></tr><tr><td data-t="Recht">E-Mails ansehen (<code>gmail.readonly</code>), ab Version 0.4.8 und nur auf Wunsch</td><td data-t="Wofür">um abgeschickte Bewerbungen und Antworten zu erkennen. JobBot fragt erst danach, wenn du diese Funktion einschaltest</td></tr></tbody></table>
-<ul><li>JobBot schickt <strong>nie selbst eine Bewerbung</strong> an eine Firma.</li><li>Ohne die Postfach-Prüfung (siehe unten) liest JobBot über diese Anmeldung keine Mails.</li><li>Dein Google-Passwort sieht JobBot nicht. Du gibst es nur bei Google ein.</li><li>Gespeichert werden nur deine E-Mail-Adresse und der Zugang, den Google ausstellt. Der Zugang liegt im geschützten Speicher deines Geräts (Windows-Anmeldeinformationsverwaltung oder Schlüsselbund des Mac).</li><li>Daten aus deinem Google-Konto werden nicht verkauft, nicht für Werbung verwendet, nicht an eine KI geschickt und nicht an andere weitergegeben.</li></ul>
-<p>Die Nutzung von Daten aus Google-Diensten hält sich an die <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
-<p><strong>Zugang löschen:</strong> in JobBot unter „Einstellungen“ → „E-Mail (Gmail)“ auf „Abmelden“ und dann auf „Speichern“ klicken, oder jederzeit in deinem <a href="https://myaccount.google.com/connections">Google-Konto</a>.</p>
-<h2>Was auf deinem Gerät liegt</h2>
-<p>Einstellungen, persönliche Angaben, Briefe, gemerkte Anzeigen und die Übersicht deiner Bewerbungen. Passwörter und Schlüssel liegen im geschützten Speicher des Geräts. Das alles bleibt dort, bis du es löschst.</p>
-<h2>Wohin JobBot Daten schickt</h2>
-<table><thead><tr><th>Dienst</th><th>Was</th><th>Wann</th></tr></thead><tbody><tr><td data-t="Dienst">EURES (EU-Jobportal)</td><td data-t="Was">Suchbegriff, Bundesland, Vollzeit/Teilzeit</td><td data-t="Wann">bei jeder Suche</td></tr><tr><td data-t="Dienst">Adzuna</td><td data-t="Was">Suchbegriff, Ort und Umkreis, dein Adzuna-Zugang</td><td data-t="Wann">nur, wenn du ein Adzuna-Konto einträgst</td></tr><tr><td data-t="Dienst">OpenStreetMap</td><td data-t="Was">dein Wohnort (nur der Ort)</td><td data-t="Wann">einmal, falls JobBot ihn nicht kennt oder du Adzuna nutzt</td></tr><tr><td data-t="Dienst">Webseiten von Firmen und der Bewerbungslink aus der Anzeige</td><td data-t="Was">nichts über dich, die Seite wird nur geöffnet</td><td data-t="Wann">um Anschrift und E-Mail-Adresse der Firma zu finden</td></tr><tr><td data-t="Dienst">Google Gemini oder Anthropic Claude</td><td data-t="Was">Lebenslauf, Stellenanzeige und deine freiwilligen Angaben zum Brief</td><td data-t="Wann">nur, wenn du die KI-Hilfen einschaltest. Mit „Auf diesem Computer“ bleiben die Bewerbungsschreiben samt Lebenslauf bei dir</td></tr><tr><td data-t="Dienst">Ollama (Modell-Download)</td><td data-t="Was">nichts über dich, das Sprachmodell wird nur geladen</td><td data-t="Wann">nur, wenn du auf „Modell laden“ klickst</td></tr><tr><td data-t="Dienst">Gmail oder dein Mail-Anbieter</td><td data-t="Was">deine Entwürfe und Mails</td><td data-t="Wann">beim Senden</td></tr><tr><td data-t="Dienst">GitHub</td><td data-t="Was">nichts über dich, nur die Frage nach einer neuen Version</td><td data-t="Wann">beim Öffnen und bei Updates</td></tr></tbody></table>
-<p>Wie bei jeder Verbindung im Internet sehen diese Dienste deine IP-Adresse.</p>
-<p><strong>Zur KI:</strong> Vor dem Senden entfernt JobBot Name, Adresse, Telefon, E-Mail und Geburtsdatum. Frühere Arbeitgeber und Schulen bleiben stehen, ganz anonym ist der Text also nicht. Beim kostenlosen Gemini darf Google die Texte für seine KI nutzen, und Mitarbeiter können sie lesen.</p>
-<h2>Postfach-Prüfung (freiwillig)</h2>
-<p>Am Computer kann JobBot dein Postfach nach Antworten auf deine Bewerbungen durchsuchen. Das ist am Anfang ausgeschaltet. Es geht mit einem App-Passwort oder, ab Version 0.4.8, mit der Google-Anmeldung und dem zusätzlichen Leserecht.</p>
-<ul><li>Bei gesendeten Mails liest JobBot nur Datum, Betreff, Empfänger und technische Kennungen der Mail.</li><li>Ganze Mails liest JobBot nur, wenn sie zu einer deiner Bewerbungen gehören oder von der Firma kommen. Anhänge werden nicht ausgewertet.</li><li>Gespeichert werden nur Absender, Betreff, Tag und technische Kennungen, und zwar nur auf deinem Gerät.</li><li>JobBot ändert und löscht dabei nichts, und kein Text aus deinen Mails geht an eine KI.</li></ul>
-<p><strong>Leserecht zurücknehmen:</strong> die Funktion ausschalten und in den Einstellungen auf „Neu anmelden“ und „Speichern“ klicken. Ganz löschen kannst du den Zugang wie oben beschrieben.</p>
-<h2>Feedback</h2>
-<p>„Feedback geben“ schickt deinen Text, die JobBot-Version und dein System an den Entwickler. Er sieht dabei deine E-Mail-Adresse und nutzt sie nur, um dir zu antworten. Auf Wunsch löscht er die Mail.</p>
-<h2>Deine Rechte</h2>
-<p>Für Daten, die der Entwickler von dir hat (nur Feedback-Mails), kannst du Auskunft, Berichtigung und Löschung verlangen. Schreib dafür an die Adresse oben. Du kannst dich auch bei der österreichischen <a href="https://www.dsb.gv.at">Datenschutzbehörde</a> beschweren.</p>
-<h2>Änderungen</h2>
-<p>Ändert sich etwas, wird diese Seite angepasst und das Datum oben erneuert.</p>
-<h2>Diese Webseite</h2>
-<p>Die Seite setzt keine Cookies, lädt nichts von fremden Servern und wertet deinen Besuch nicht aus. Sie liegt bei GitHub Pages, einem Dienst von GitHub in den USA, von dort kommen auch die Downloads. GitHub sieht und speichert dabei deine IP-Adresse, siehe <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
-</main>
-<footer><div class="in"><span class="ai">* MADE WITH AI *</span><a href="datenschutz.html">Datenschutz</a><a href="nutzung.html">Nutzungsbedingungen</a><a href="impressum.html">Impressum</a><a href="mailto:jobbot.feedback@gmail.com">Feedback</a><span>Privates Projekt, ohne Garantie. Kein Angebot von EURES oder AMS.</span></div></footer>
-</body>
-</html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobBot Österreich ist umgezogen</title><link rel="canonical" href="https://jobbot-oesterreich.github.io/datenschutz.html"><meta http-equiv="refresh" content="0; url=https://jobbot-oesterreich.github.io/datenschutz.html"></head>
+<body><p>JobBot Österreich ist umgezogen: <a href="https://jobbot-oesterreich.github.io/datenschutz.html">https://jobbot-oesterreich.github.io/datenschutz.html</a></p></body></html>
